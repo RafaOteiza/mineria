@@ -1,0 +1,49 @@
+Grupo,Equipo_1,Equipo_2
+A,Qatar,Ecuador
+A,Senegal,Paises Bajos
+A,Qatar,Senegal
+A,Paises Bajos,Ecuador
+A,Ecuador,Senegal
+A,Paises Bajos,Qatar
+B,Inglaterra,Iran
+B,EEUU,Gales
+B,Gales,Iran
+B,Inglaterra,EEUU
+B,Gales,Inglaterra
+B,Iran,EEUU
+C,Argentina,Arabia Saudita
+C,Mexico,Polonia
+C,Polonia,Arabia Saudita
+C,Argentina,Mexico
+C,Polonia,Argentina
+C,Arabia Saudita,Mexico
+D,Dinamarca,Tunez
+D,Francia,Australia
+D,Tunez,Australia
+D,Francia,Dinamarca
+D,Australia,Dinamarca
+D,Tunez,Francia
+E,Alemania,Japon
+E,España,Costa Rica
+E,Japon,Costa Rica
+E,España,Alemania
+E,Japon,España
+E,Costa Rica,Alemania
+F,Marruecos,Croacia
+F,Belgica,Canada
+F,Belgica,Marruecos
+F,Croacia,Canada
+F,Croacia,Belgica
+F,Canada,Marruecos
+G,Suiza,Camerun
+G,Brasil,Serbia
+G,Camerun,Serbia
+G,Brasil,Suiza
+G,Serbia,Suiza
+G,Camerun,Brasil
+H,Uruguay,Corea del Sur
+H,Portugal,Ghana
+H,Corea del Sur,Ghana
+H,Portugal,Uruguay
+H,Ghana,Uruguay
+H,Corea del Sur,Portugal

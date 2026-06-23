@@ -1,0 +1,73 @@
+Grupo,Equipo_1,Equipo_2
+A,Mexico,Chequia
+A,Corea del Sur,Sudafrica
+A,Mexico,Corea del Sur
+A,Chequia,Sudafrica
+A,Mexico,Sudafrica
+A,Chequia,Corea del Sur
+B,Canada,Bosnia y Herzegovina
+B,Suiza,Qatar
+B,Canada,Suiza
+B,Bosnia y Herzegovina,Qatar
+B,Canada,Qatar
+B,Bosnia y Herzegovina,Suiza
+C,Brasil,Escocia
+C,Haiti,Marruecos
+C,Brasil,Haiti
+C,Escocia,Marruecos
+C,Brasil,Marruecos
+C,Escocia,Haiti
+D,Paraguay,Turquia
+D,Australia,EEUU
+D,Paraguay,Australia
+D,Turquia,EEUU
+D,Paraguay,EEUU
+D,Turquia,Australia
+E,Ecuador,Alemania
+E,Costa de Marfil,Curazao
+E,Ecuador,Costa de Marfil
+E,Alemania,Curazao
+E,Ecuador,Curazao
+E,Alemania,Costa de Marfil
+F,Paises Bajos,Suecia
+F,Japon,Tunez
+F,Paises Bajos,Japon
+F,Suecia,Tunez
+F,Paises Bajos,Tunez
+F,Suecia,Japon
+G,Belgica,Iran
+G,Egipto,Nueva Zelanda
+G,Belgica,Egipto
+G,Iran,Nueva Zelanda
+G,Belgica,Nueva Zelanda
+G,Iran,Egipto
+H,España,Uruguay
+H,Arabia Saudita,Cabo Verde
+H,España,Arabia Saudita
+H,Uruguay,Cabo Verde
+H,España,Cabo Verde
+H,Uruguay,Arabia Saudita
+I,Noruega,Francia
+I,Senegal,Irak
+I,Noruega,Senegal
+I,Francia,Irak
+I,Noruega,Irak
+I,Francia,Senegal
+J,Argentina,Austria
+J,Argelia,Jordania
+J,Argentina,Argelia
+J,Austria,Jordania
+J,Argentina,Jordania
+J,Austria,Argelia
+K,Colombia,Portugal
+K,Uzbekistan,RD Congo
+K,Colombia,Uzbekistan
+K,Portugal,RD Congo
+K,Colombia,RD Congo
+K,Portugal,Uzbekistan
+L,Inglaterra,Croacia
+L,Panama,Ghana
+L,Inglaterra,Panama
+L,Croacia,Ghana
+L,Inglaterra,Ghana
+L,Croacia,Panama
